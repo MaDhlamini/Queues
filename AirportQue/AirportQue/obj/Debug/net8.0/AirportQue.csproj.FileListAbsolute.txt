@@ -1,0 +1,14 @@
+C:\Users\27682\source\repos\AirportQue\AirportQue\bin\Debug\net8.0\AirportQue.exe
+C:\Users\27682\source\repos\AirportQue\AirportQue\bin\Debug\net8.0\AirportQue.deps.json
+C:\Users\27682\source\repos\AirportQue\AirportQue\bin\Debug\net8.0\AirportQue.runtimeconfig.json
+C:\Users\27682\source\repos\AirportQue\AirportQue\bin\Debug\net8.0\AirportQue.dll
+C:\Users\27682\source\repos\AirportQue\AirportQue\bin\Debug\net8.0\AirportQue.pdb
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.AssemblyInfoInputs.cache
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.AssemblyInfo.cs
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.csproj.CoreCompileInputs.cache
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.dll
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\refint\AirportQue.dll
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.pdb
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\AirportQue.genruntimeconfig.cache
+C:\Users\27682\source\repos\AirportQue\AirportQue\obj\Debug\net8.0\ref\AirportQue.dll
